@@ -1,0 +1,38 @@
+.skill{margin:13px 0;line-height:1.72}.skill b{display:block;color:#33587b}
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 0}
+.w1,.w2,.w4{grid-template-columns:1fr}
+.proof{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:7px;background:white;color:#36465d;box-shadow:0 3px 9px #68402826,0 0 0 1px #75644517;border-radius:3px;cursor:zoom-in;font:inherit;font-size:14px}
+.proof img{width:100%;height:150px;object-fit:contain;margin:auto}
+.w1 img,.w2 img,.w4 img{height:auto}.proof span{padding-top:6px}
+.w3{grid-template-columns:repeat(3,minmax(0,1fr))}.w3 button:first-child{grid-column:1/-1}.w3 button:first-child img{height:auto;max-height:320px;object-fit:cover}
+.viewer img{width:100%;display:block;cursor:zoom-in}.viewer img.big{width:max(165%,1100px);max-width:none;cursor:zoom-out}
+.viewer button{left:8px}.viewer #size{left:125px}
+@media(hover:hover){.proof:hover{transform:translateY(-3px)}}
+@media(max-width:600px){.works{gap:10px}.w0,.w3{grid-template-columns:1fr}.proof img{height:auto;max-height:220px}.skill{font-size:16px}body dialog.viewer{padding:8px}.viewer button{font-size:16px}article h2{margin-block:10px}}
+@media print{#printPages>div{padding:8mm;font-size:12pt}#printPages .skill{margin:6px 0}#printPages .proof{box-shadow:none;break-inside:avoid}#printPages .works{grid-template-columns:1fr}#printPages .w3{grid-template-columns:repeat(3,1fr)}#printPages .proof img{height:auto;max-height:65mm}#printPages .w3 img{max-height:38mm}#printPages .w3 button:first-child img{max-height:56mm}#printPages .comparison{display:flex;gap:8mm}.comparison div{padding:4mm;background:#eef4fb;flex:1}}
+.poll{background:#fff8f5;margin-top:20px;padding:16px;box-shadow:0 2px 7px #62322f20;font-size:16px}
+.poll button{display:block;margin:8px 0;background:#334c69;color:white;border-radius:6px;padding:6px 12px}
+.metric{margin-top:14px}.metric div{background:linear-gradient(90deg,#ce698a var(--a),#95bee2 var(--a));height:15px;border-radius:3px;margin:5px 0}
+.metric b:first-of-type{color:#973953}.metric b:last-of-type{color:#30557f}
+.deskDemo{text-align:center}.screenShot{margin:auto;width:min(100%,480px);aspect-ratio:720/516;overflow:hidden;border-radius:10px;box-shadow:0 0 0 7px #35455a,0 7px 0 7px #233249;line-height:0;background:#263c50}
+.screenShot img{height:100%;width:auto;max-width:none;user-select:none;-webkit-user-drag:none}.screenShot img[hidden]{display:none}.pan{cursor:ew-resize;touch-action:pan-y}
+.switchZoom{display:flex;align-items:center;justify-content:center;gap:12px;margin:23px auto 0;color:#304663;font-size:16px;font-weight:600;flex-wrap:wrap}.shortcut{width:132px;transition:transform .15s}.switchZoom:active .shortcut,.switchZoom[aria-pressed=true] .shortcut{transform:translateY(4px) scale(.95)}.deskDemo small{color:#45526a;display:block;margin-top:6px}
+.sideBy{display:grid;grid-template-columns:1fr 16% 1fr;align-items:center;gap:8px}.sideBy img{width:100%;display:block}
+.w3 .proof img{object-fit:contain}.w3{grid-template-columns:1fr 1fr}
+@media(max-width:600px){.w3{grid-template-columns:1fr}.switchZoom{gap:2px}.screenShot{width:95%}}
+@media print{#printPages .w0{grid-template-columns:1fr 1fr}#printPages .w0 img{max-height:45mm}#printPages .w3{grid-template-columns:1fr 1fr}#printPages .w3 img{max-height:53mm}}
+.w3 button:first-child{grid-column:auto}
+.w3 .proof img,.w3 button:first-child img{height:175px;object-fit:contain}
+.w3 .proof:nth-child(3){position:relative;transform:rotate(-1deg)}
+.w3 .proof:nth-child(3):before{content:"";position:absolute;top:-7px;width:72px;height:19px;background:repeating-linear-gradient(90deg,#f8cdd762 0 7px,#fff4 7px 14px),repeating-linear-gradient(#f1abb99c 0 7px,#ffefd8bb 7px 14px);transform:rotate(4deg)}
+@media screen {
+main>.pc{width:100%;min-width:0;container-type:inline-size}
+.pc .label{white-space:nowrap;flex:none;padding-inline:8px}
+@container (max-width:330px){.pc .label{font-size:15px;margin-left:6px}.pc .machine{zoom:.82}}
+@container (max-width:284px){.pc .label{font-size:14px;margin-left:2px}.pc .machine{zoom:.65}}
+@container (max-width:241px){.pc .machine{zoom:.5}.pc .label{font-size:13px;padding-inline:4px}}
+article h2.methodsTitle{clear:both;text-wrap:balance;font-size:clamp(18px,5.15vw,28px)}
+footer:has(.methodLink){flex-wrap:wrap;gap:4px}
+footer .methodLink{margin-left:auto;text-wrap:balance}
+@media(max-width:460px){footer .methodLink{font-size:15px}}
+}

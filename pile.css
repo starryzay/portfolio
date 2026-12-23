@@ -1,0 +1,37 @@
+#pile{display:none;position:fixed;inset:0;overflow:hidden;z-index:30;background:var(--felt,none) center/215px 215px,#f8e5ed;pointer-events:none}
+body:has(dialog[open]) #pile{display:block}
+body:has(dialog[open]) main{visibility:hidden}
+body dialog[open]::backdrop{background:transparent;animation:none}
+body dialog.viewer[open]::backdrop{background:#40374d66}
+.loosePage{width:clamp(310px,31vw,590px);position:absolute;top:var(--y);left:var(--x);transform:rotate(var(--angle));border-radius:3px;background:var(--paper,none) 0 0/155px,#fffdf9;box-shadow:0 1px 2px #61486640,2px 7px 13px #67466035;color:#546277}
+.loosePage.type2,.loosePage.type3{width:clamp(158px,16vw,275px);padding:14px 16px;font:15px/1.4 serif}
+.type2{background:var(--paper,none),#ffefbc}.type3{background:var(--paper,none),#dfedff}
+.type2:after,.type3:after{content:'';position:absolute;top:-8px;left:27%;width:45%;height:21px;transform:rotate(4deg);background:repeating-linear-gradient(90deg,#fff6 0 7px,transparent 7px 14px),repeating-linear-gradient(#fff6 0 7px,transparent 7px 14px),#efbace}
+.type3:after{background-color:#a7caec}
+.officialPaper{position:relative;container-type:inline-size;padding:5% 7% 8% 11%;font:16px/1.65 "BiauKai","KaiTi","Songti TC",serif;letter-spacing:.02em}
+.officialPaper>*{font-size:3.7cqw}
+.officialPaper .binding{position:absolute;left:3%;top:23%;height:49%;border-left:1px dashed #aba8a1;display:flex;flex-direction:column;justify-content:space-evenly;font-size:2.8cqw;padding-left:2px}
+.officialPaper .refnum{text-align:right;font-size:2.65cqw;margin-bottom:4%}
+.sigTitle{margin-bottom:6%}.sigTitle span{font-size:1.5em}.sigTitle small{float:right;line-height:3}
+.field,.itemrow{display:flex;align-items:flex-start;margin:.24em 0}
+.itemrow{margin-left:1.7em}
+.ink{flex:1;padding-top:.65em}.ink i{display:block;height:.3em;border-radius:1px;background:currentColor;opacity:.18;margin-bottom:1em}
+.officialPaper .routing,.officialPaper .contacts,.officialPaper .meet{font-size:2.95cqw;margin:3% 0}
+.officialPaper .contacts{width:52%;margin-left:auto}
+.officialPaper .agency{text-align:center;font-size:5.7cqw;letter-spacing:.08em}
+.officialPaper .approval{display:grid;grid-template-columns:repeat(3,1fr);border:1px dotted #8b8d95;font-size:3cqw}
+.approval div{height:7em;padding:.3em;border-top:1px dotted #8b8d95;margin-top:.8em}
+.officialPaper .pageMark{text-align:center;margin-top:8%;font-size:2.5cqw}
+.folio:has(.officialPaper){padding:0}.folio:has(.officialPaper):before{display:none}
+.viewer .folio:has(.officialPaper){min-width:510px;max-width:770px;margin:auto}
+@media(prefers-reduced-motion:no-preference){
+.loosePage{animation:unpack .58s cubic-bezier(.2,.76,.34,1) var(--delay) backwards}
+@keyframes unpack{from{translate:var(--fly) 72px;rotate:-9deg;opacity:0}75%{translate:0 -4px;rotate:1deg;opacity:1}to{translate:0 0;rotate:0deg}}
+}
+@media(max-width:700px){
+.loosePage{left:var(--mobilex);top:var(--mobiley);width:65vw}
+.loosePage.type2,.loosePage.type3{width:39vw;padding:8px}
+.loosePage .letterhead{font-size:16px;margin:8px auto}
+body dialog:not(.viewer){max-height:80dvh}
+}
+@media print{#pile{display:none!important}#printPages .officialPaper{max-width:112mm;margin:auto}}

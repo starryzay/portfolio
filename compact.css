@@ -1,0 +1,47 @@
+@media screen and (min-width:801px) and (max-height:849px) and (min-aspect-ratio:4/5){
+ body main{margin-block:0;border-block-width:32px 42px;padding-block:12px 10px;row-gap:3px}
+ main #board{row-gap:clamp(28px,4vh,38px);padding-block:10px}
+ main #board .note{min-height:clamp(132px,21vh,175px);padding-block:37px 16px}
+ main>.pc{margin-block:8px 0}
+ main>.cal{margin-top:8px}
+}
+@media screen and (min-width:801px) and (max-height:849px) and (min-aspect-ratio:4/5){
+ main>.cal{zoom:.86;width:89%;justify-self:center}
+ main>.cal .flag{bottom:-13px;right:-16%;translate:0 0}
+ main>.pc{margin-top:22px}
+}
+@media screen and (min-width:801px) and (max-height:690px){
+ body main{border-block-width:25px 32px}
+ main>.cal{zoom:.73;width:80%}
+ main>.cal .flag{bottom:2px;right:-20%}
+ main #board .note{min-height:clamp(124px,21vh,145px);padding-block:34px 11px}
+}
+@media screen and (min-width:801px) and (max-height:590px){
+ body main{padding-block:6px; border-block-width:18px 24px}
+ main>.cal{zoom:.63}
+ main>.pc{margin-top:7px}
+ main #board .note{min-height:113px;padding-block:31px 5px}
+ main #board .note i{scale:.65;bottom:0}
+}
+@media screen and (min-width:801px) and (max-height:849px){
+ main #board .note:after{top:7px;width:17px;height:17px}
+ main #board .note i{bottom:2px;right:5%;scale:.76}
+ main #board .note small{padding-bottom:0}
+}
+@media screen and (min-width:801px) and (max-height:690px){
+ body main{padding-block:7px;border-block-width:22px 26px}
+ main #board{row-gap:26px}
+ main #board .note{min-height:clamp(118px,20vh,139px)}
+}
+@media screen and (min-width:801px) and (max-height:849px) and (min-aspect-ratio:4/5){
+ main .loose .eraser{left:33%;top:22px}
+ main>.cal .flag{bottom:-55px;right:-21%}
+}
+@media screen and (min-width:801px) and (max-height:690px){
+ main>.cal .flag{bottom:-54px;right:-26%}
+}
+@media screen and (min-width:801px) and (max-height:590px){
+ main>.cal .flag{bottom:-46px;right:-26%}
+}
+@media screen and (min-width:801px) and (max-width:950px) and (max-height:849px){main .loose .eraser{left:31%}}
+@media screen and (min-width:801px) and (min-aspect-ratio:4/5){main .loose .eraser{top:16%;left:32%;bottom:auto}}
